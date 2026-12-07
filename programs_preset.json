@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "preset_name": "PipidonDrakona Default",
+    "description": "Мой набор под Windows 11",
+    "version": "1.7",
+    "last_updated": "2026-11-07"
+  },
+  "winget_apps": [
+    {
+      "name": "Zen Browser",
+      "id": "Zen-Team.Zen-Browser",
+      "exactMatch": false
+    },
+    {
+      "name": "Telegram Desktop",
+      "id": "Telegram.TelegramDesktop",
+      "exactMatch": false
+    },
+    {
+      "name": "Discord",
+      "id": "Discord.Discord",
+      "exactMatch": false
+    },
+    {
+      "name": "Steam",
+      "id": "Valve.Steam",
+      "exactMatch": false
+    },
+    {
+      "name": "Epic Games Launcher",
+      "id": "EpicGames.EpicGamesLauncher",
+      "exactMatch": false
+    },
+    {
+      "name": "Visual Studio Code",
+      "id": "Microsoft.VisualStudioCode",
+      "exactMatch": false
+    },
+    {
+      "name": "VLC Media Player",
+      "id": "VideoLAN.VLC",
+      "exactMatch": false
+    },
+    {
+      "name": "Flameshot",
+      "id": "Flameshot.Flameshot",
+      "exactMatch": false
+    },
+    {
+      "name": "qBittorrent",
+      "id": "qBittorrent.qBittorrent",
+      "exactMatch": false
+    },
+    {
+      "name": "WinRAR",
+      "id": "RARLab.WinRAR",
+      "exactMatch": false
+    },
+    {
+      "name": "WinSCP",
+      "id": "WinSCP.WinSCP",
+      "exactMatch": false
+    },
+    {
+      "name": "FluentCleaner",
+      "id": "Builtbybel.FluentCleaner",
+      "exactMatch": false
+    },
+    {
+      "name": "TaskSlinger",
+      "id": "TaskSlinger.TaskSlinger",
+      "exactMatch": false
+    },
+    {
+      "name": "Revo Uninstaller",
+      "id": "RevoUninstaller.RevoUninstaller",
+      "exactMatch": false
+    },
+    {
+      "name": "Flow Launcher",
+      "id": "Flow-Launcher.Flow-Launcher",
+      "exactMatch": false
+    },
+    {
+      "name": "AIMP",
+      "id": "AIMP.AIMP",
+      "exactMatch": false
+    },
+    {
+      "name": "SteelSeries GG",
+      "id": "SteelSeries.GG",
+      "exactMatch": false
+    },
+    {
+      "name": "Ente Auth",
+      "id": "ente-io.auth-desktop",
+      "exactMatch": false
+    },
+    {
+      "name": "Blur Auto Clicker",
+      "id": "Blur009.BlurAutoClicker",
+      "exactMatch": false
+    },
+    {
+      "name": "PineconeMC",
+      "id": "ElyPrismLauncher.ElyPrismLauncher.MSVC",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 8",
+      "id": "EclipseAdoptium.Temurin.8.JRE",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 11",
+      "id": "EclipseAdoptium.Temurin.11.JRE",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 17",
+      "id": "EclipseAdoptium.Temurin.17.JRE",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 21",
+      "id": "EclipseAdoptium.Temurin.21.JRE",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 25",
+      "id": "EclipseAdoptium.Temurin.25.JRE",
+      "exactMatch": false
+    }
+  ],
+  "store_apps": [
+    {
+      "name": "Monitorian",
+      "id": "9nw33j738bl0"
+    },
+    {
+      "name": "TranslucentTB",
+      "id": "9PF4KZ2VN4W9"
+    }
+  ]
+}

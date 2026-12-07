@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "preset_name": "Ubibolenie Default",
+    "description": "Набор Ubiboblenie под Windows 11",
+    "version": "1.7",
+    "last_updated": "2026-11-07"
+  },
+  "winget_apps": [
+    {
+      "name": "Google Chrome",
+      "id": "Google.Chrome",
+      "exactMatch": false
+    },
+    {
+      "name": "Discord",
+      "id": "Discord.Discord",
+      "exactMatch": false
+    },
+    {
+      "name": "Steam",
+      "id": "Valve.Steam",
+      "exactMatch": false
+    },
+    {
+      "name": "Epic Games Launcher",
+      "id": "EpicGames.EpicGamesLauncher",
+      "exactMatch": false
+    },
+    {
+      "name": "VLC Media Player",
+      "id": "VideoLAN.VLC",
+      "exactMatch": false
+    },
+    {
+      "name": "Flameshot",
+      "id": "Flameshot.Flameshot",
+      "exactMatch": false
+    },
+    {
+      "name": "FluentCleaner",
+      "id": "Builtbybel.FluentCleaner",
+      "exactMatch": false
+    },
+    {
+      "name": "Filee",
+      "id": "KnifeLemon.Filee",
+      "exactMatch": false
+    },
+    {
+      "name": "WinRAR",
+      "id": "RARLab.WinRAR",
+      "exactMatch": false
+    },
+    {
+      "name": "Revo Uninstaller",
+      "id": "RevoUninstaller.RevoUninstaller",
+      "exactMatch": false
+    },
+    {
+      "name": "SteelSeries GG",
+      "id": "SteelSeries.GG",
+      "exactMatch": false
+    },
+    {
+      "name": "qBittorrent",
+      "id": "qBittorrent.qBittorrent",
+      "exactMatch": false
+    },
+    {
+      "name": "PineconeMC",
+      "id": "ElyPrismLauncher.ElyPrismLauncher.MSVC",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 8",
+      "id": "EclipseAdoptium.Temurin.8.JRE",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 11",
+      "id": "EclipseAdoptium.Temurin.11.JRE",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 17",
+      "id": "EclipseAdoptium.Temurin.17.JRE",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 21",
+      "id": "EclipseAdoptium.Temurin.21.JRE",
+      "exactMatch": false
+    },
+    {
+      "name": "Eclipse Temurin JRE with Hotspot 25",
+      "id": "EclipseAdoptium.Temurin.25.JRE",
+      "exactMatch": false
+    }
+  ],
+  "store_apps": [
+    {
+      "name": "Monitorian",
+      "id": "9nw33j738bl0"
+    },
+    {
+      "name": "HyperX NGENUITY",
+      "id": "9p1tbxr6qdcx"
+    }
+  ]
+}

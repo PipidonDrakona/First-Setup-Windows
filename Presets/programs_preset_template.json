@@ -1,0 +1,60 @@
+{
+  "_README": "═══════════════════════════════════════════════════════════",
+  "_README_1": "Этот файл — ШАБЛОН с пояснениями. Не используйте его напрямую!",
+  "_README_2": "1. Скопируйте этот файл",
+  "_README_3": "2. Переименуйте в programs_preset.json",
+  "_README_4": "3. Заполните поля своими данными",
+  "_README_5": "4. Удалите все поля начинающиеся с '_'",
+  "_README_6": "═══════════════════════════════════════════════════════════",
+
+  "meta": {
+    "preset_name": "Название вашего пресета",
+    "description": "Описание: для чего этот набор приложений",
+    "version": "1.0",
+    "last_updated": "2026-09-16"
+  },
+
+  "_WINGET_APPS": "═══════════════════════════════════════════════════════════",
+  "_WINGET_APPS_1": "Приложения из winget. ОСНОВНОЙ способ установки программ.",
+  "_WINGET_APPS_2": "ID пакета: выполните 'winget search название' в PowerShell",
+  "_WINGET_APPS_3": "Или откройте https://winstall.app и найдите приложение",
+  "_WINGET_APPS_4": "version: НЕ требуется, если версия уже в ID (например, Python.Python.3.14).",
+  "_WINGET_APPS_5": "exactMatch: true = точное совпадение ID (флаг -e), false = обычный поиск",
+  "_WINGET_APPS_6": "exactMatch нужен для Python и других пакетов с похожими ID",
+  "_WINGET_APPS_7": "═══════════════════════════════════════════════════════════",
+
+  "winget_apps": [
+    {
+      "name": "Zen Browser",
+      "id": "Zen-Team.Zen-Browser",
+      "exactMatch": false
+    },
+    {
+      "name": "Telegram Desktop",
+      "id": "Telegram.TelegramDesktop",
+      "exactMatch": false
+    },
+    {
+      "name": "Python 3.14",
+      "id": "Python.Python.3.14",
+      "exactMatch": true
+    }
+  ],
+
+  "_STORE_APPS": "═══════════════════════════════════════════════════════════",
+  "_STORE_APPS_1": "Приложения из Microsoft Store",
+  "_STORE_APPS_2": "ID: откройте приложение в браузере, скопируйте из URL",
+  "_STORE_APPS_3": "Пример: https://apps.microsoft.com/detail/9nw33j738bl0 → ID = 9nw33j738bl0",
+  "_STORE_APPS_4": "═══════════════════════════════════════════════════════════",
+
+  "store_apps": [
+    {
+      "name": "Monitorian",
+      "id": "9nw33j738bl0"
+    },
+    {
+      "name": "TranslucentTB",
+      "id": "9PF4KZ2VN4W9"
+    }
+  ]
+}
