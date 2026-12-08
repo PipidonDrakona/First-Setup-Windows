@@ -1,9 +1,9 @@
 
 $ErrorActionPreference = "Stop"
 
-$repoUrl = "https://github.com/PipidonDrakona/First-Setup-Windows/archive/refs/heads/main.zip"
+$repoUrl = "https://github.com/PipidonDrakona/winready/archive/refs/heads/main.zip"
 $desktop = [Environment]::GetFolderPath("Desktop")
-$destination = Join-Path $desktop "First Setup Windows"
+$destination = Join-Path $desktop "WinReady"
 
 if (Test-Path $destination) {
     Write-Host "Folder already exists: $destination" -ForegroundColor Yellow
@@ -17,15 +17,15 @@ $zipPath = Join-Path $tempRoot "project.zip"
 try {
     New-Item -ItemType Directory -Path $tempRoot | Out-Null
 
-    Write-Host "Downloading First Setup Windows..." -ForegroundColor Cyan
+    Write-Host "Downloading WinReady..." -ForegroundColor Cyan
     Invoke-WebRequest -Uri $repoUrl -OutFile $zipPath -UseBasicParsing
 
     Write-Host "Extracting archive..." -ForegroundColor Cyan
     Expand-Archive -LiteralPath $zipPath -DestinationPath $tempRoot -Force
 
-    $source = Join-Path $tempRoot "First-Setup-Windows-main"
+    $source = Join-Path $tempRoot "winready-main"
 
-    if (-not (Test-Path (Join-Path $source "First_Setup_Windows.ps1"))) {
+    if (-not (Test-Path (Join-Path $source "WinReady.ps1"))) {
         throw "Main project script was not found in the archive."
     }
 
