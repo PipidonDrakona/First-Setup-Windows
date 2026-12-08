@@ -150,4 +150,13 @@ First Setup Windows\
 
 ---
 
-Конец памятки.
+## Сторонние инструменты
+
+First Setup Windows использует следующие сторонние проекты:
+
+- **Microsoft Activation Scripts (MAS)** — Massgrave. Лицензия GNU GPL-3.0. https://github.com/massgravel/Microsoft-Activation-Scripts
+- **Win11Debloat** — Raphire. Лицензия MIT. https://github.com/Raphire/Win11Debloat
+
+Скрипты не включены в состав проекта. Они загружаются непосредственно из официальных источников во время выполнения соответствующих этапов.
+
+Все права на сторонние инструменты принадлежат их первоначальным авторам. First Setup Windows является самостоятельным проектом и не претендует на авторство сторонних разработок.
