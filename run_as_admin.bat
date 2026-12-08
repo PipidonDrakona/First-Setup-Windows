@@ -10,12 +10,12 @@ if %errorlevel% neq 0 (
 )
 
 echo ============================================
-echo First Setup Windows - Launcher
+echo WinReady - Launcher
 echo ============================================
 echo.
 
 :: Пути
-set "scriptPath=%~dp0First_Setup_Windows.ps1"
+set "scriptPath=%~dp0WinReady.ps1"
 
 :: Проверка существования скрипта
 if not exist "%scriptPath%" (
@@ -43,7 +43,7 @@ if "!hasWT!"=="0" if exist "%wtPath%" (
 )
 
 echo.
-echo [INFO] Launching First_Setup_Windows.ps1...
+echo [INFO] Launching WinReady.ps1...
 echo.
 
 :: Запуск скрипта
