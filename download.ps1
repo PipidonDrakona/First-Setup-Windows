@@ -1,19 +1,13 @@
 
-# ============================================
-# First Setup Windows — загрузчик проекта
-# Original author: PipidonDrakona
-# ============================================
-
 $ErrorActionPreference = "Stop"
 
 $repoUrl = "https://github.com/PipidonDrakona/First-Setup-Windows/archive/refs/heads/main.zip"
 $desktop = [Environment]::GetFolderPath("Desktop")
 $destination = Join-Path $desktop "First Setup Windows"
 
-# Не перезаписываем существующую папку
 if (Test-Path $destination) {
-    Write-Host "Папка уже существует: $destination" -ForegroundColor Yellow
-    Write-Host "Удалите или переименуйте её перед повторной загрузкой."
+    Write-Host "Folder already exists: $destination" -ForegroundColor Yellow
+    Write-Host "Remove or rename it before downloading again."
     return
 }
 
@@ -23,27 +17,27 @@ $zipPath = Join-Path $tempRoot "project.zip"
 try {
     New-Item -ItemType Directory -Path $tempRoot | Out-Null
 
-    Write-Host "Скачивание First Setup Windows..." -ForegroundColor Cyan
+    Write-Host "Downloading First Setup Windows..." -ForegroundColor Cyan
     Invoke-WebRequest -Uri $repoUrl -OutFile $zipPath -UseBasicParsing
 
-    Write-Host "Распаковка архива..." -ForegroundColor Cyan
+    Write-Host "Extracting archive..." -ForegroundColor Cyan
     Expand-Archive -LiteralPath $zipPath -DestinationPath $tempRoot -Force
 
     $source = Join-Path $tempRoot "First-Setup-Windows-main"
 
     if (-not (Test-Path (Join-Path $source "First_Setup_Windows.ps1"))) {
-        throw "В архиве не найден основной скрипт проекта."
+        throw "Main project script was not found in the archive."
     }
 
     Move-Item -LiteralPath $source -Destination $destination
 
     Write-Host ""
-    Write-Host "Загрузка успешно завершена!" -ForegroundColor Green
-    Write-Host "Папка проекта: $destination" -ForegroundColor Green
-    Write-Host "Основной скрипт автоматически не запускался." -ForegroundColor Yellow
+    Write-Host "Download completed successfully!" -ForegroundColor Green
+    Write-Host "Project folder: $destination" -ForegroundColor Green
+    Write-Host "The main setup script was NOT executed." -ForegroundColor Yellow
 }
 catch {
-    Write-Host "Ошибка загрузки: $_" -ForegroundColor Red
+    Write-Host "Download error: $_" -ForegroundColor Red
 }
 finally {
     if (Test-Path $tempRoot) {
