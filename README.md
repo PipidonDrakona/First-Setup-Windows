@@ -135,6 +135,7 @@ First Setup Windows\
 - Перед запуском проверь активный `programs_preset.json`: скрипт устанавливает приложения из него.
 - Создание точки восстановления не гарантируется. На него могут влиять настройки защиты системы и ограничения Windows. Точка восстановления не заменяет резервную копию важных файлов.
 - MAS и Win11Debloat загружают и запускают сторонние скрипты из интернета. Перед выбором параметров Win11Debloat читай их описание.
+- Загрузка и выполнение удалённого кода связаны с риском безопасности: содержимое скрипта на внешнем сервере может измениться или сам источник может быть скомпрометирован. Используй только официальные источники и учитывай этот риск перед запуском.
 - Скрипт не ведёт отдельный файл логов: сообщения выводятся в консоль.
 - При ошибке установки отдельного приложения проверь его ID, доступность источника и сообщение WinGet. Не считай общий финальный экран доказательством того, что каждый этап завершился успешно.
 - Очистка временных данных выполняется на этапе 10.
@@ -142,21 +143,30 @@ First Setup Windows\
 ## ПОЛЕЗНЫЕ ССЫЛКИ
 
 - **Win11Debloat:** https://github.com/Raphire/Win11Debloat
+- **Microsoft Activation Scripts (MAS):** https://github.com/massgravel/Microsoft-Activation-Scripts
+- **UniGetUI:** https://github.com/Devolutions/UniGetUI
 - **Каталог WinGet:** https://winstall.app
 - **Microsoft Store:** https://apps.microsoft.com
-- **UniGetUI:** https://github.com/Devolutions/UniGetUI
 - **Проверка JSON:** https://jsonlint.com
 - **Документация WinGet:** https://learn.microsoft.com/windows/package-manager/winget/
 
 ---
 
-## Сторонние инструменты
+## СТОРОННИЕ ИНСТРУМЕНТЫ И ПРОЕКТЫ
 
-First Setup Windows использует следующие сторонние проекты:
+First Setup Windows использует следующие сторонние разработки:
 
-- **Microsoft Activation Scripts (MAS)** — Massgrave. Лицензия GNU GPL-3.0. https://github.com/massgravel/Microsoft-Activation-Scripts
-- **Win11Debloat** — Raphire. Лицензия MIT. https://github.com/Raphire/Win11Debloat
+- **Microsoft Activation Scripts (MAS)** — Massgrave. Лицензия GNU GPL-3.0.
+  https://github.com/massgravel/Microsoft-Activation-Scripts
 
-Скрипты не включены в состав проекта. Они загружаются непосредственно из официальных источников во время выполнения соответствующих этапов.
+- **Win11Debloat** — Raphire. Лицензия MIT.
+  https://github.com/Raphire/Win11Debloat
 
-Все права на сторонние инструменты принадлежат их первоначальным авторам. First Setup Windows является самостоятельным проектом и не претендует на авторство сторонних разработок.
+- **UniGetUI** — Devolutions. Информация о лицензии и условиях использования доступна в официальном репозитории.
+  https://github.com/Devolutions/UniGetUI
+
+MAS и Win11Debloat не включены в состав проекта. Их скрипты загружаются непосредственно из официальных источников во время выполнения соответствующих этапов.
+
+UniGetUI используется как отдельное приложение и устанавливается на соответствующем этапе настройки Windows.
+
+Все права на сторонние инструменты и проекты принадлежат их первоначальным авторам. First Setup Windows является самостоятельным проектом и не претендует на авторство сторонних разработок.
