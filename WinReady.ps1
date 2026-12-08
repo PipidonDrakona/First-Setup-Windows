@@ -1,5 +1,5 @@
 # ============================================
-# First Setup Windows
+# WinReady
 # Безопасная начальная настройка Windows 11
 #
 # Версия: 2.2.2
@@ -9,7 +9,7 @@
 #
 # License: GNU General Public License v3.0
 # License URL: https://www.gnu.org/licenses/gpl-3.0.html
-# Repository: https://github.com/PipidonDrakona/First-Setup-Windows
+# Repository: https://github.com/PipidonDrakona/WinReady
 #
 # Назначение: Установка компонентов, обновление ПО,
 # удаление bloatware и телеметрии
