@@ -1,5 +1,8 @@
 # FIRST SETUP WINDOWS
 
+**Original author:** PipidonDrakona  
+**License:** GNU General Public License v3.0 (GPL-3.0)
+
 ## Личная памятка
 
 **Версия скрипта:** 2.2.2
