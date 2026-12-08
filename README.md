@@ -1,4 +1,4 @@
-# FIRST SETUP WINDOWS
+# WinReady
 
 **Original author:** PipidonDrakona  
 **License:** GNU General Public License v3.0 (GPL-3.0)
