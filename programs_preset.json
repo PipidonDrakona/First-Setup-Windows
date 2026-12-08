@@ -2,8 +2,8 @@
   "meta": {
     "preset_name": "PipidonDrakona Default",
     "description": "Мой набор под Windows 11",
-    "version": "1.7",
-    "last_updated": "2026-11-07"
+    "version": "1.8",
+    "last_updated": "2026-12-08"
   },
   "winget_apps": [
     {
@@ -82,8 +82,8 @@
       "exactMatch": false
     },
     {
-      "name": "AIMP",
-      "id": "AIMP.AIMP",
+      "name": "Git",
+      "id": "Git.Git",
       "exactMatch": false
     },
     {
