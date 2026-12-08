@@ -1,10 +1,23 @@
-﻿# Безопасная начальная настройка Windows 11
+# ============================================
+# First Setup Windows
+# Безопасная начальная настройка Windows 11
+#
 # Версия: 2.2.2
+# Original author: PipidonDrakona
 # Автор: PipidonDrakona
 # Дата: 2026.11.07
-# Назначение: Установка компонентов, обновление ПО, удаление bloatware и телеметрии
+#
+# License: GNU General Public License v3.0
+# License URL: https://www.gnu.org/licenses/gpl-3.0.html
+# Repository: https://github.com/PipidonDrakona/First-Setup-Windows
+#
+# Назначение: Установка компонентов, обновление ПО,
+# удаление bloatware и телеметрии
 # БЕЗ создания рисков для безопасности или стабильности системы.
+#
 # Примечание: Запускать от имени администратора.
+# ============================================
+
 Write-Host "`n============================================" -ForegroundColor Cyan
 Write-Host "  Windows 11 Setup Script v2.2.2" -ForegroundColor Cyan
 Write-Host "  Автор: PipidonDrakona" -ForegroundColor Gray
